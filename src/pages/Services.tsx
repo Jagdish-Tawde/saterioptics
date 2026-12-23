@@ -2,6 +2,7 @@ import { ClipboardList, Eye, Glasses, ScanLine, Sun } from 'lucide-react'
 import { PageIntro } from '../components/PageIntro'
 import { WhatsAppAction } from '../components/ContactActions'
 import { business } from '../config/business'
+import { InlineVideo } from '../components/InlineVideo'
 
 const details = [
   { id: 'eye-testing', icon: Eye, title: 'Computerised eye-power testing', copy: 'An eye-power check measures the correction you may need in your spectacle lenses. Ask the store about arranging a check before selecting your frames.' },
@@ -20,6 +21,7 @@ export function Services() {
         <span className="icon-box"><Icon aria-hidden="true" /></span><div><h2>{title}</h2><p>{copy}</p></div>
       </article>)}</div>
       <aside className="info-panel">
+        <InlineVideo src="/images/editorial/eye-testing-video.mp4" poster="/images/editorial/eye-testing.jpeg" title="Eye testing in progress at Shree Sateri Optics" caption="Eye testing in store" />
         <h2>Planning an eye-power check?</h2><p>Ask about availability before you visit. Bring your current prescription if you have one.</p>
         <WhatsAppAction label="Ask About Eye Testing" fallback="View contact details" message={`Hello ${business.name}, I'd like to ask about in-store eye-power testing.`} className="button primary" />
         <p className="disclaimer">For medical eye concerns, consult a qualified eye-care professional.</p>

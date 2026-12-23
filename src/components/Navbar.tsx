@@ -6,7 +6,7 @@ import { pages } from '../config/pages'
 
 export function Brand({ onClick }: { onClick?: () => void }) {
   return <Link className="brand" to="/" onClick={onClick}>
-    <img src="/images/mark.svg" alt="" width="44" height="44" />
+    <img src="/images/brand-logo.jpeg" alt="" width="52" height="52" />
     <span>{business.name}<small>Optical store</small></span>
   </Link>
 }

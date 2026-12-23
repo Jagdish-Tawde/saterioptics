@@ -1,7 +1,8 @@
-import { MapPin, Store } from 'lucide-react'
+import { MapPin } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { Hero } from '../components/Hero'
 import { HowItWorks } from '../components/HowItWorks'
+import { InlineVideo } from '../components/InlineVideo'
 import { ProductGrid } from '../components/ProductGrid'
 import { SafeImage } from '../components/SafeImage'
 import { ServiceCard, services } from '../components/ServiceCard'
@@ -36,13 +37,23 @@ export function Home() {
         <ProductGrid items={featured} />
       </div>
     </section>
+    <section className="section eyewear-video-section" aria-labelledby="eyewear-video-heading">
+      <div className="container video-feature-grid">
+        <div className="section-heading">
+          <h2 id="eyewear-video-heading">Take a closer look</h2>
+          <p>See more of the spectacles available to explore in store.</p>
+        </div>
+        <div className="video-gallery">
+          <InlineVideo src="/images/editorial/eyewear-showcase.mp4" poster="/images/editorial/store-showroom.jpeg" title="A video showing spectacles at Shree Sateri Optics" caption="A look at our spectacle collection" />
+          <InlineVideo src="/images/editorial/shop-entry.mp4" title="Entering the Shree Sateri Optics shop" caption="Step inside our shop" />
+        </div>
+      </div>
+    </section>
     <HowItWorks />
     <section className="section store-section" aria-labelledby="store-heading">
       <div className="container why-grid">
         <figure className="store-photo editorial-photo reveal">
-          {business.storePhoto
-            ? <SafeImage src={business.storePhoto} alt={`The ${business.name} shop`} />
-            : <div className="store-photo-placeholder"><Store size={58} strokeWidth={1} aria-hidden="true" /><span>Shop photo coming soon</span></div>}
+          <SafeImage src="/images/editorial/store-owner.jpeg" alt={`${business.name} owner at the frame counter`} />
         </figure>
         <div className="store-copy">
           <h2 id="store-heading">Why choose us?</h2>

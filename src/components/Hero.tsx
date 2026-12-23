@@ -17,8 +17,8 @@ export function Hero() {
         </div>
       </div>
       <figure className="hero-photo editorial-photo">
-        <SafeImage src="/images/boutique-hero.webp" alt="Tortoiseshell optical frames photographed on warm limestone" eager />
-        <figcaption>Illustrative image</figcaption>
+        <SafeImage src="/images/editorial/store-wide.jpeg" alt="A wide view of the Shree Sateri Optics showroom and frame displays" eager />
+        <figcaption>Inside Shree Sateri Optics</figcaption>
       </figure>
     </div>
   </section>

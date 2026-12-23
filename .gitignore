@@ -4,3 +4,4 @@ dist/
 *.iml
 .env.local
 .env.*.local
+picvideo/
